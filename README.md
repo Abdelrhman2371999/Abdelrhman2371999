@@ -19,7 +19,7 @@
 
 ## 🎯 Core Expertise
 
-```yaml
+```
 Programming:      ["C", "Python", "Bash", "PowerShell", "YAML"]
 DevOps:           ["Docker", "Kubernetes", "GitHub Actions", "CI/CD"]
 Networking:       ["F5 Load Balancers", "Palo Alto Firewalls", "NGINX", "CCNA"]
