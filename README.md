@@ -16,7 +16,6 @@
 
 
 ## 🎯 Core Expertise
-```
 
 Programming:      ["C", "Python", "Bash", "PowerShell", "YAML"]
 DevOps:           ["Docker", "Kubernetes", "GitHub Actions", "CI/CD"]
@@ -25,7 +24,6 @@ Security:         ["Network Security", "Automation", "Packet Analysis"]
 Systems:          ["Linux Administration", "Windows Server", "Embedded Systems"]
 Automation:       ["Python Scripting", "Bash Automation", "Infrastructure as Code"]
 Content:          ["YouTube Tutorials", "Tech Articles", "Open Source Projects"]
-```
 
 ---
 
@@ -91,11 +89,6 @@ Collection of C and Python scripts for network security, automation, and F5/Palo
 ![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)
 ![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-### **Automation Tools:**
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
 
 ### **Operating Systems:**
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
@@ -255,13 +248,6 @@ Collection of C and Python scripts for network security, automation, and F5/Palo
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&height=50)](mailto:abdelrhmanhamedmousaa@gmail.com)
 
 </div>
-
-### **📧 Contact Information:**
-- **Email:** abdelrhmanhamedmousaa@gmail.com
-- **YouTube:** [Cyber Bytes](https://www.youtube.com/@Cyber_bytes_01)
-- **Twitter:** [@abdel15621](https://x.com/abdel15621)
-- **LinkedIn:** [abdelrhman-hamed23](https://linkedin.com/in/abdelrhman-hamed23)
-- **GitHub:** [Abdelrhman2371999](https://github.com/Abdelrhman2371999)
 
 ### **👨‍💻 All of my projects are available at:**
 [![Portfolio](https://img.shields.io/badge/🌐-My_GitHub_Portfolio-black?style=for-the-badge&logo=github)](https://github.com/Abdelrhman2371999)
