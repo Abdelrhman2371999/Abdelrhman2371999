@@ -109,58 +109,6 @@ Collection of C and Python scripts for network security, automation, and F5/Palo
 
 ---
 
-## 🔧 Automation & Projects
-
-### **Network Automation:**
-
-# Example: F5 Load Balancer Automation
-import requests
-from f5.bigip import ManagementRoot
-
-# Automate F5 configuration
-def configure_f5_vip():
-    mgmt = ManagementRoot("f5-device.local", "admin", "password")
-    vs = mgmt.tm.ltm.virtuals.virtual.create(
-        name='web_vip',
-        partition='Common',
-        destination='10.1.1.100:80'
-    )
-    return vs
-
-
-### **Security Automation:**
-
-#!/bin/bash
-# Palo Alto Firewall Automation
-# Automate security policy deployment
-
-# Configure security rules
-configure_palo_alto() {
-    echo "Configuring Palo Alto Security Policies..."
-    # API calls to Palo Alto firewall
-    curl -X POST "https://${PANORAMA}/api/" \
-         -d "<request><security><policy></policy></security></request>"
-}
-
-
-### **Infrastructure as Code:**
-
-# Kubernetes Deployment with NGINX
-apiVersion: apps/v1
-kind: Deployment
-metadata:
-  name: nginx-plus
-spec:
-  replicas: 3
-  template:
-    spec:
-      containers:
-      - name: nginx
-        image: nginx-plus:latest
-        ports:
-        - containerPort: 80
-
-
 
 ## 📚 Learning Resources
 
