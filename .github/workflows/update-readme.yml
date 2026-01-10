@@ -1,8 +1,7 @@
-name: Update README
+name: Update README Activity
 
 on:
   schedule:
-    # Runs every 6 hours
     - cron: '0 */6 * * *'
   workflow_dispatch:
 
@@ -10,18 +9,10 @@ jobs:
   update-readme:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout Repository
-        uses: actions/checkout@v3
-
-      - name: Update README with Latest Stats
-        run: |
-          # This script could be extended to update dynamic content
-          echo "✅ README update automated at $(date)" >> update-log.txt
-          
-      - name: Commit and Push Changes
-        run: |
-          git config --local user.email "action@github.com"
-          git config --local user.name "GitHub Action"
-          git add -A
-          git commit -m "📈 Automated README update" || echo "No changes to commit"
-          git push
+      - uses: actions/checkout@v3
+      - uses: jamesgeorge007/github-activity-readme@master
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          COMMIT_MSG: "🔄 Auto-update activity"
+          MAX_LINES: 10
