@@ -15,18 +15,15 @@
 </div>
 
 ---
-```
-## 🎯 Core Expertise
-
-Programming:      ["C", "Python", "Bash", "PowerShell", "YAML"]
-DevOps:           ["Docker", "Kubernetes", "GitHub Actions", "CI/CD"]
-Networking:       ["F5 Load Balancers", "Palo Alto Firewalls", "NGINX", "CCNA"]
-Security:         ["Network Security", "Automation", "Packet Analysis"]
-Systems:          ["Linux Administration", "Windows Server", "Embedded Systems"]
-Automation:       ["Python Scripting", "Bash Automation", "Infrastructure as Code"]
-Content:          ["YouTube Tutorials", "Tech Articles", "Open Source Projects"]
-```
----
+| Category | Technologies & Skills |
+|----------|----------------------|
+| **Programming** | C, Python, Bash, PowerShell, YAML |
+| **DevOps** | Docker, Kubernetes, GitHub Actions, CI/CD |
+| **Networking** | F5 Load Balancers, Palo Alto Firewalls, NGINX, CCNA |
+| **Security** | Network Security, Automation, Packet Analysis |
+| **Systems** | Linux Administration, Windows Server, Embedded Systems |
+| **Automation** | Python Scripting, Bash Automation, Infrastructure as Code |
+| **Content** | YouTube Tutorials, Tech Articles, Open Source Projects |
 
 ---
 
