@@ -14,6 +14,7 @@
 
 </div>
 
+---
 
 ## 🎯 Core Expertise
 
@@ -24,6 +25,8 @@ Security:         ["Network Security", "Automation", "Packet Analysis"]
 Systems:          ["Linux Administration", "Windows Server", "Embedded Systems"]
 Automation:       ["Python Scripting", "Bash Automation", "Infrastructure as Code"]
 Content:          ["YouTube Tutorials", "Tech Articles", "Open Source Projects"]
+
+---
 
 ---
 
@@ -327,4 +330,3 @@ I believe that **automation can solve 80% of repetitive tasks**, and I'm on a mi
 
 </div>
 ```
-**الملف جاهز 100% للنسخ واللصق في مستودعك الشخصي!** 🚀
