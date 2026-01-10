@@ -329,4 +329,3 @@ I believe that **automation can solve 80% of repetitive tasks**, and I'm on a mi
   ![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer&animation=fadeIn)
 
 </div>
-```
