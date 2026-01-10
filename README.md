@@ -1,4 +1,3 @@
-# 📋 **الملف النهائي الكامل مع كل التحديثات:**
 <div align="center">
 
 <h1 align="center">Hi 👋, I'm</h1>
@@ -113,7 +112,7 @@ Collection of C and Python scripts for network security, automation, and F5/Palo
 ## 🔧 Automation & Projects
 
 ### **Network Automation:**
-```python
+
 # Example: F5 Load Balancer Automation
 import requests
 from f5.bigip import ManagementRoot
@@ -127,10 +126,10 @@ def configure_f5_vip():
         destination='10.1.1.100:80'
     )
     return vs
-```
+
 
 ### **Security Automation:**
-```bash
+
 #!/bin/bash
 # Palo Alto Firewall Automation
 # Automate security policy deployment
@@ -142,10 +141,10 @@ configure_palo_alto() {
     curl -X POST "https://${PANORAMA}/api/" \
          -d "<request><security><policy></policy></security></request>"
 }
-```
+
 
 ### **Infrastructure as Code:**
-```yaml
+
 # Kubernetes Deployment with NGINX
 apiVersion: apps/v1
 kind: Deployment
@@ -160,9 +159,8 @@ spec:
         image: nginx-plus:latest
         ports:
         - containerPort: 80
-```
 
----
+
 
 ## 📚 Learning Resources
 
