@@ -15,7 +15,7 @@
 </div>
 
 ---
-
+```
 ## 🎯 Core Expertise
 
 Programming:      ["C", "Python", "Bash", "PowerShell", "YAML"]
@@ -25,7 +25,7 @@ Security:         ["Network Security", "Automation", "Packet Analysis"]
 Systems:          ["Linux Administration", "Windows Server", "Embedded Systems"]
 Automation:       ["Python Scripting", "Bash Automation", "Infrastructure as Code"]
 Content:          ["YouTube Tutorials", "Tech Articles", "Open Source Projects"]
-
+```
 ---
 
 ---
