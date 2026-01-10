@@ -1,6 +1,6 @@
 # 👨‍💻 Abdelrhman Hamed
 
-**Technical Consultant @ MCS | Freshance Instructor (Python & Linux) | Networking & Security Specialist**
+**Technical Consultant @ MCS | Freelaner Instructor (Python & Linux) | Networking & Security Specialist**
 
 ## 🚀 About Me
 - 🔭 Currently working on: Kubernetes, NGINX, and Security Automation
