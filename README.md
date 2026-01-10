@@ -19,7 +19,6 @@
 
 ## 🎯 Core Expertise
 
-```
 Programming:      ["C", "Python", "Bash", "PowerShell", "YAML"]
 DevOps:           ["Docker", "Kubernetes", "GitHub Actions", "CI/CD"]
 Networking:       ["F5 Load Balancers", "Palo Alto Firewalls", "NGINX", "CCNA"]
@@ -99,7 +98,7 @@ Collection of C and Python scripts for network security, automation, and F5/Palo
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
 
----
+
 
 ## 📚 Learning Resources
 
