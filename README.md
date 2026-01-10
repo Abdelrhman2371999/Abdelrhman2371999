@@ -51,14 +51,17 @@
 
 ### 🔥 **NGINX Plus Gateway Fabric Suite**
 [![NGINX Plus](https://img.shields.io/badge/🚀-NGINX_Plus_Gateway_Suite-blue?style=for-the-badge)](https://github.com/Abdelrhman2371999/NGINX-Plus-Gateway-Fabric-installation-Suite)
+
 A comprehensive toolkit for deploying and managing NGINX Plus and NGF in production Kubernetes environments.
 
 ### 🎥 **YouTube Tutorial Series**
 [![YouTube Series](https://img.shields.io/badge/🎬-Cyber_Bytes_Tutorials-red?style=for-the-badge)](https://www.youtube.com/@Cyber_bytes_01)
+
 Practical tutorials on Python automation, network security, and DevOps tools.
 
 ### 🔐 **Network Security Automation**
 [![Security](https://img.shields.io/badge/🛡️-Network_Security_Scripts-red?style=for-the-badge)](https://github.com/Abdelrhman2371999/Scripting-Lab---Network-Security)
+
 Collection of C and Python scripts for network security, automation, and F5/Palo Alto device management.
 
 ---
