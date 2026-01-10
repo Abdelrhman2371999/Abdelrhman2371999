@@ -193,7 +193,7 @@ I believe that **automation can solve 80% of repetitive tasks**, and I'm on a mi
   <a href="https://linkedin.com/in/abdelrhman-hamed23">
     <img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=LinkedIn&logoColor=white" height="40">
   </a>
-  <a href="https://twitter.com/Cyber_bytes_01">
+  <a href="[https://twitter.com/Cyber_bytes_01](https://x.com/abdel15621)">
     <img src="https://img.shields.io/badge/-Twitter-1DA1F2?style=for-the-badge&logo=Twitter&logoColor=white" height="40">
   </a>
   <a href="mailto:abdelrhmanhamedmousaa@gmail.com">
