@@ -1,7 +1,6 @@
 <div align="center">
 
-<h1 align="center">Hi 👋, I'm</h1>
-<h1 align="center" style="color: #2563eb; font-size: 3em;">Abdelrhman Hamed</h1>
+<h1 align="center">Hi 👋, I'm</h1><h1 align="center" style="color: #2563eb; font-size: 3em;">Abdelrhman Hamed</h1>
 <h3 align="center">Technical Consultant & Security Specialist | Python & Linux Instructor</h3>
 
 <div align="center">
