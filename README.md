@@ -16,6 +16,21 @@ I work on application delivery and network security: F5 BIG-IP, NGINX and Palo A
 | [Scripting Lab: Network Security](https://github.com/Abdelrhman2371999/Scripting-Lab---Network-Security) | C and Python exercises, from basics to a network scanner and file encryption |
 | [Smart Automatic Car](https://github.com/Abdelrhman2371999/Level-3-Autonomous-Car) | Graduation project: a self-driving model car with two AVR microcontrollers |
 
+## Latest updates
+
+<!--START_SECTION:stats-->
+<!--END_SECTION:stats-->
+
+<!--START_SECTION:projects-->
+<!--END_SECTION:projects-->
+
+### Recent activity
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
+
+<sub>This section updates automatically every day with [GitHub Actions](.github/workflows/update-readme.yml).</sub>
+
 ## What I work with
 
 | Area | Technologies |
