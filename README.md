@@ -118,12 +118,12 @@ I work on application delivery and network security: F5 BIG-IP, NGINX and Palo A
 ## 🔥 Recent activity
 
 <!--START_SECTION:activity-->
-- 2027-01-01: Updated [PyMultiTool](https://github.com/Abdelrhman2371999/PyMultiTool)
-- 2027-01-01: Updated [Xpand](https://github.com/Abdelrhman2371999/Xpand)
-- 2027-01-01: Updated [Scripting-Lab---Network-Security](https://github.com/Abdelrhman2371999/Scripting-Lab---Network-Security)
 - 2027-01-01: Updated [Library-Management-System-Database](https://github.com/Abdelrhman2371999/Library-Management-System-Database)
-- 2027-01-01: Updated [Embedded_linux](https://github.com/Abdelrhman2371999/Embedded_linux)
-- 2026-12-31: Opened a pull request in [NGINX-Ingress-Controller-Deployment](https://github.com/Abdelrhman2371999/NGINX-Ingress-Controller-Deployment)
+- 2027-01-01: Updated [Nginx-Plus-Guide](https://github.com/Abdelrhman2371999/Nginx-Plus-Guide)
+- 2027-01-01: Updated [IRON_ASCENT_APP](https://github.com/Abdelrhman2371999/IRON_ASCENT_APP)
+- 2027-01-01: Updated [Xpand](https://github.com/Abdelrhman2371999/Xpand)
+- 2026-12-31: Updated [NGINX-Ingress-Controller-Deployment](https://github.com/Abdelrhman2371999/NGINX-Ingress-Controller-Deployment)
+- 2027-01-01: Updated [Daily-Work-Tracker](https://github.com/Abdelrhman2371999/Daily-Work-Tracker)
 <!--END_SECTION:activity-->
 
 <div align="center">
